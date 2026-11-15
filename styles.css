@@ -162,7 +162,7 @@ h3 { font-size: 1.25rem; font-weight: 800; line-height: 1.2; }
 .tool p { font-size: 0.95rem; line-height: 1.4; color: rgba(255, 255, 255, 0.9); }
 .tool { grid-template-rows: 60px 1fr auto; }
 .tool h3 { align-self: end; }
-/* Eleven tiles never fill a grid evenly, so the first one takes two cells, as it does in the app. */
+/* Eleven tiles never fill a grid evenly, so the first one takes two cells. */
 .tool-wide { grid-column: span 2; }
 
 .glyph { height: 60px; display: flex; align-items: center; font-family: var(--rounded); font-weight: 900; line-height: 1; }
